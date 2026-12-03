@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader } from "@/components/site/PageHeader";
 import { CtaBand, WorkSection } from "@/components/site/sections";
+import { site } from "@/data/site";
 
 const title = "Work — Web Development Projects | AVION";
 const description =
@@ -14,10 +15,10 @@ export const Route = createFileRoute("/work")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/work" },
+      { property: "og:url", content: `${site.url}/work` },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/work" }],
+    links: [{ rel: "canonical", href: `${site.url}/work` }],
   }),
   component: WorkPage,
 });

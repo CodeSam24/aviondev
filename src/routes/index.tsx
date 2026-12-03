@@ -12,6 +12,7 @@ import {
   ServicesSection,
   WorkSection,
 } from "@/components/site/sections";
+import { site } from "@/data/site";
 
 const title = "AVION — Modern Websites for Businesses That Want to Stand Out";
 const description =
@@ -25,10 +26,10 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: `${site.url}/` },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: `${site.url}/` }],
   }),
   component: Index,
 });

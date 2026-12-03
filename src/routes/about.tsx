@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader } from "@/components/site/PageHeader";
 import { AboutSection, BenefitsSection, CtaBand } from "@/components/site/sections";
+import { site } from "@/data/site";
 
 const title = "About AVION — Freelance Web Development by Samuel Davis";
 const description =
@@ -14,10 +15,10 @@ export const Route = createFileRoute("/about")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "profile" },
-      { property: "og:url", content: "/about" },
+      { property: "og:url", content: `${site.url}/about` },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/about" }],
+    links: [{ rel: "canonical", href: `${site.url}/about` }],
   }),
   component: AboutPage,
 });
