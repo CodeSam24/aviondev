@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader } from "@/components/site/PageHeader";
 import { CtaBand, PricingSection } from "@/components/site/sections";
+import { site } from "@/data/site";
 
 const title = "Pricing — Website Packages | AVION";
 const description =
@@ -14,10 +15,10 @@ export const Route = createFileRoute("/pricing")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/pricing" },
+      { property: "og:url", content: `${site.url}/pricing` },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/pricing" }],
+    links: [{ rel: "canonical", href: `${site.url}/pricing` }],
   }),
   component: PricingPage,
 });

@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageHeader } from "@/components/site/PageHeader";
 import { CtaBand, PricingSection, ProcessSection } from "@/components/site/sections";
+import { site } from "@/data/site";
 
 const title = "Process — How a Project Works | AVION";
 const description =
@@ -14,10 +15,10 @@ export const Route = createFileRoute("/process")({
       { property: "og:title", content: title },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/process" },
+      { property: "og:url", content: `${site.url}/process` },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/process" }],
+    links: [{ rel: "canonical", href: `${site.url}/process` }],
   }),
   component: ProcessPage,
 });

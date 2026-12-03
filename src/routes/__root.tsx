@@ -14,6 +14,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { Toaster } from "@/components/ui/sonner";
+import { site } from "@/data/site";
 
 function NotFoundComponent() {
   return (
@@ -102,11 +103,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@context": "https://schema.org",
           "@type": "ProfessionalService",
           name: "AVION",
+          url: site.url,
           description:
             "AVION is a freelance web development studio building modern, responsive websites for small businesses, creators, coaches, and local businesses.",
           email: "samueldavis5506@gmail.com",
           founder: { "@type": "Person", name: "Samuel Davis" },
-          sameAs: ["https://github.com/CodeSam24"],
+          sameAs: [
+            "https://github.com/CodeSam24",
+            "https://www.instagram.com/avion.dev",
+          ],
           serviceType: "Web design and development",
         }),
       },
@@ -149,4 +154,3 @@ function RootComponent() {
     </QueryClientProvider>
   );
 }
-
