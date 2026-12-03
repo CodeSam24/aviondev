@@ -12,6 +12,7 @@ export const site = {
   role: "Freelance Web Development",
   owner: "Samuel Davis",
   email: "samueldavis5506@gmail.com",
+  url: "https://aviondev.app",
   cashApp: { handle: "$fluxsam", url: "https://cash.app/$fluxsam" },
   tagline: "Modern websites for businesses that want to stand out.",
   description:
